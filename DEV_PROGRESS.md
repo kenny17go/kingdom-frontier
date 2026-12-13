@@ -194,3 +194,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C4.1 PWA preview
 - Added isolated preview HTML, manifest and service worker. Core HTML and manifest precached; optional icon PNGs pending manual upload to assets/kingdom-icon-{180,192,512}.png. Cache handles exact preview resources only. JS syntax and readback passed; real offline/install tests pending. Official unchanged.
+
+### C4.1 icon verification
+- User uploaded all three approved PNG icons; GitHub base64 readback verified PNG signature and exact 180, 192, 512 square dimensions. Device installation and airplane-mode tests remain pending.
