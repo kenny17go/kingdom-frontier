@@ -227,3 +227,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C6.5b I seam correction
 - Revised I city paths in assets/c65-terrain-overlay-revised.svg. Approximate 128px fill raster: one grass region, zero overlapping city interior pixels, expected eight port labels. Exact stroke raster and all-tile farm-city adjacency still pending. Game unchanged.
+
+### C6.5c farm-city adjacency audit
+- Approximate raster contact audit: 24/24 pass; failures none. Report data/c65-city-adjacency-audit.json. Exact SVG renderer validation remains pending; game unchanged.
