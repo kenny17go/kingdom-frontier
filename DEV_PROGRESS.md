@@ -147,3 +147,7 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 - User confirmed Japanese storybook art and required castle shapes to match farm scoring topology. Retain Canvas/JS, no Phaser.
 - Added data/base72-art-contract.json for all 24 tiles; full city edges, distinct city groups, fixed road width (32/256 provisional), farm flood-fill acceptance and rotation checks.
 - Contract only: actual masks, L/O/P semantic review, production regression and art integration remain pending. Official unchanged.
+
+### C1b mask candidate atlas
+- Generated 24 raster-derived masks (128px prototype, road width 16px), flood-filled farm regions and compared edge-port partitions.
+- 22/24 passed; failed: O, P. Candidate atlas assets/base72-mask-candidate.svg; not production art. City group separation and city adjacency not yet verified. Official unchanged.
