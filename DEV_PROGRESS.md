@@ -275,3 +275,10 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 ### V1.0 RC1 — user acceptance complete
 - User explicitly reported PASS on all eight device acceptance items: UI, player flag colors, flag raising/waving, pan/zoom, full game/results, 29/29 offline cache, airplane-mode play, saved progress restoration.
 - RC1 accepted; release ready. Official index remains unchanged pending explicit publication approval. No further feature expansion planned for V1.0.
+
+
+### V1.0 official release
+- Explicit user approval received after 8/8 RC1 device acceptance. Published root index.html (commit 14d94292536a31dc2abdd04ec94c201965f7d9a1), kingdom-v1.webmanifest and kingdom-v1-sw.js. Root-relative asset references corrected, separate release cache, root URL offline alias. No engine changes; existing save key retained.
+- RC1 unchanged (SHA 8e11e6c8f6e9e2b1b841b6cac571e1d2b39cbc62); old root archived as preview/legacy-v06-beta6.html. Syntax and all changed-file readbacks passed.
+- Public HTTP verification attempted but web tool could not access site/manifest; commit workflow lookup returned no runs. Deployment and production-scope offline behavior remain unverified, not a confirmed failure. User should open official URL and check V1.0 and 29/29 cache. Root SW scope includes preview paths, but fetch handler only intercepts production resources.
+- V1.0 feature development frozen; future changes require separate maintenance or expansion phase.
