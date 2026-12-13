@@ -212,3 +212,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C6.2 mandatory art geometry
 - Added data/base72-art-constraints-c62.json derived from reference: 24 types/72 copies, per-city full edges and corners, separate group seams, road groups, farm ports/adjacency, shields and junction buildings. Structural validation and readback passed. Actual rendered art topology remains unverified; no game or official release changes.
+
+### C6.3 art direction decision
+- User approved using classic Carcassonne tile terrain silhouettes and wall/field boundaries as geometric references, redrawing original Japanese storybook artwork rather than copying original illustrations. Preserve A–X topology, corner coverage, shields and junction terminators. Validate against the illustrated inventory before accepting rendered assets. No new assets or release changes in this step.
