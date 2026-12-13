@@ -1,0 +1,810 @@
+{
+  "version": "C1",
+  "status": "geometry contract, not raster masks",
+  "size": 256,
+  "edgeOrder": [
+    "N",
+    "E",
+    "S",
+    "W"
+  ],
+  "roadWidth": 32,
+  "cityEdgeCoverage": 1,
+  "portOrder": "clockwise, two per edge",
+  "tiles": [
+    {
+      "id": "A",
+      "edges": "GGRG",
+      "cityGroups": [],
+      "roadGroups": [
+        [
+          2
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "cities": []
+        }
+      ],
+      "temple": true,
+      "shieldGroup": null
+    },
+    {
+      "id": "B",
+      "edges": "GGGG",
+      "cityGroups": [],
+      "roadGroups": [],
+      "farmRegions": [
+        {
+          "ports": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "cities": []
+        }
+      ],
+      "temple": true,
+      "shieldGroup": null
+    },
+    {
+      "id": "C",
+      "edges": "CCCC",
+      "cityGroups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "roadGroups": [],
+      "farmRegions": [],
+      "temple": false,
+      "shieldGroup": 0
+    },
+    {
+      "id": "D",
+      "edges": "RCRG",
+      "cityGroups": [
+        [
+          1
+        ]
+      ],
+      "roadGroups": [
+        [
+          0,
+          2
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            0,
+            5,
+            6,
+            7
+          ],
+          "cities": []
+        },
+        {
+          "ports": [
+            1,
+            4
+          ],
+          "cities": [
+            0
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "E",
+      "edges": "CGGG",
+      "cityGroups": [
+        [
+          0
+        ]
+      ],
+      "roadGroups": [],
+      "farmRegions": [
+        {
+          "ports": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "cities": [
+            0
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "F",
+      "edges": "GCGC",
+      "cityGroups": [
+        [
+          1,
+          3
+        ]
+      ],
+      "roadGroups": [],
+      "farmRegions": [
+        {
+          "ports": [
+            0,
+            1
+          ],
+          "cities": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            4,
+            5
+          ],
+          "cities": [
+            0
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": 0
+    },
+    {
+      "id": "G",
+      "edges": "CGCG",
+      "cityGroups": [
+        [
+          0,
+          2
+        ]
+      ],
+      "roadGroups": [],
+      "farmRegions": [
+        {
+          "ports": [
+            2,
+            3
+          ],
+          "cities": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            6,
+            7
+          ],
+          "cities": [
+            0
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "H",
+      "edges": "GCGC",
+      "cityGroups": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "roadGroups": [],
+      "farmRegions": [
+        {
+          "ports": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "cities": [
+            0,
+            1
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "I",
+      "edges": "GCCG",
+      "cityGroups": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "roadGroups": [],
+      "farmRegions": [
+        {
+          "ports": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "cities": [
+            0,
+            1
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "J",
+      "edges": "CRRG",
+      "cityGroups": [
+        [
+          0
+        ]
+      ],
+      "roadGroups": [
+        [
+          1,
+          2
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            3,
+            4
+          ],
+          "cities": []
+        },
+        {
+          "ports": [
+            2,
+            5,
+            6,
+            7
+          ],
+          "cities": [
+            0
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "K",
+      "edges": "RCGR",
+      "cityGroups": [
+        [
+          1
+        ]
+      ],
+      "roadGroups": [
+        [
+          0,
+          3
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            7,
+            0
+          ],
+          "cities": []
+        },
+        {
+          "ports": [
+            1,
+            4,
+            5,
+            6
+          ],
+          "cities": [
+            0
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "L",
+      "edges": "RCRR",
+      "cityGroups": [
+        [
+          1
+        ]
+      ],
+      "roadGroups": [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            1,
+            4
+          ],
+          "cities": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            5,
+            6
+          ],
+          "cities": []
+        },
+        {
+          "ports": [
+            7,
+            0
+          ],
+          "cities": []
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "M",
+      "edges": "CGGC",
+      "cityGroups": [
+        [
+          0,
+          3
+        ]
+      ],
+      "roadGroups": [],
+      "farmRegions": [
+        {
+          "ports": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "cities": [
+            0
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": 0
+    },
+    {
+      "id": "N",
+      "edges": "CGGC",
+      "cityGroups": [
+        [
+          0,
+          3
+        ]
+      ],
+      "roadGroups": [],
+      "farmRegions": [
+        {
+          "ports": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "cities": [
+            0
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "O",
+      "edges": "CRRC",
+      "cityGroups": [
+        [
+          0,
+          3
+        ]
+      ],
+      "roadGroups": [
+        [
+          1,
+          2
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            2,
+            5
+          ],
+          "cities": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            3,
+            4
+          ],
+          "cities": []
+        }
+      ],
+      "temple": false,
+      "shieldGroup": 0
+    },
+    {
+      "id": "P",
+      "edges": "CRRC",
+      "cityGroups": [
+        [
+          0,
+          3
+        ]
+      ],
+      "roadGroups": [
+        [
+          1,
+          2
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            2,
+            5
+          ],
+          "cities": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            3,
+            4
+          ],
+          "cities": []
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "Q",
+      "edges": "CCGC",
+      "cityGroups": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "roadGroups": [],
+      "farmRegions": [
+        {
+          "ports": [
+            4,
+            5
+          ],
+          "cities": [
+            0
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": 0
+    },
+    {
+      "id": "R",
+      "edges": "CCGC",
+      "cityGroups": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "roadGroups": [],
+      "farmRegions": [
+        {
+          "ports": [
+            4,
+            5
+          ],
+          "cities": [
+            0
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "S",
+      "edges": "CCRC",
+      "cityGroups": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "roadGroups": [
+        [
+          2
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            4
+          ],
+          "cities": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            5
+          ],
+          "cities": [
+            0
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": 0
+    },
+    {
+      "id": "T",
+      "edges": "CCRC",
+      "cityGroups": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "roadGroups": [
+        [
+          2
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            4
+          ],
+          "cities": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            5
+          ],
+          "cities": [
+            0
+          ]
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "U",
+      "edges": "RGRG",
+      "cityGroups": [],
+      "roadGroups": [
+        [
+          0,
+          2
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            0,
+            5,
+            6,
+            7
+          ],
+          "cities": []
+        },
+        {
+          "ports": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "cities": []
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "V",
+      "edges": "GGRR",
+      "cityGroups": [],
+      "roadGroups": [
+        [
+          2,
+          3
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            5,
+            6
+          ],
+          "cities": []
+        },
+        {
+          "ports": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7
+          ],
+          "cities": []
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "W",
+      "edges": "GRRR",
+      "cityGroups": [],
+      "roadGroups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            3,
+            4
+          ],
+          "cities": []
+        },
+        {
+          "ports": [
+            5,
+            6
+          ],
+          "cities": []
+        },
+        {
+          "ports": [
+            7,
+            0,
+            1,
+            2
+          ],
+          "cities": []
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    },
+    {
+      "id": "X",
+      "edges": "RRRR",
+      "cityGroups": [],
+      "roadGroups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "farmRegions": [
+        {
+          "ports": [
+            7,
+            0
+          ],
+          "cities": []
+        },
+        {
+          "ports": [
+            1,
+            2
+          ],
+          "cities": []
+        },
+        {
+          "ports": [
+            3,
+            4
+          ],
+          "cities": []
+        },
+        {
+          "ports": [
+            5,
+            6
+          ],
+          "cities": []
+        }
+      ],
+      "temple": false,
+      "shieldGroup": null
+    }
+  ],
+  "acceptance": [
+    "City occupies full declared edge including both corners; no grass bypass.",
+    "Distinct city groups must not touch.",
+    "Roads meet edge midpoint with identical width.",
+    "Raster flood-fill must reproduce each declared farm region; junctions are barriers.",
+    "Decorations cannot obscure topology.",
+    "All four rotations must preserve edge and region correspondence."
+  ],
+  "pending": [
+    "L/O/P semantic topology review",
+    "Generate actual masks and flood-fill test",
+    "Production engine regression"
+  ]
+}
