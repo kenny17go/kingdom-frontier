@@ -170,3 +170,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C2.1 blank board repair
 - Isolated Base72 module lexical declarations to prevent global types/tile redeclaration. Combined script syntax and full AI game executed successfully: {"done":true,"turns":71,"tiles":72,"points":[39,58,38,51]}. New preview/base72-c21.html; browser DOM and deployment still unverified. Official unchanged.
+
+### C2.2 UI polish and diagnostics
+- Added preview/base72-c22.html: board texture, tile outlines, active player styling, mobile score compactness, visible runtime error reporting. Combined syntax passed; 2–5 player AI smoke tests: [{"n":2,"done":true,"tiles":72,"turns":71,"discard":0},{"n":3,"done":true,"tiles":72,"turns":71,"discard":0},{"n":4,"done":true,"tiles":72,"turns":71,"discard":0},{"n":5,"done":true,"tiles":72,"turns":71,"discard":0}]. Browser not tested; art topology pending; official unchanged.
