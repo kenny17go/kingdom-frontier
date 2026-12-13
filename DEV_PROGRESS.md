@@ -188,3 +188,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C2.7 sound and feedback
 - Added preview/base72-c27.html: optional Web Audio tones for placement, claim, next draw, scoring and victory; default off, preference saved, user gesture unlock, reduced-motion placement flash. Combined syntax passed; core scripts unchanged. Safari audio and UI not tested; terrain topology pending. Official unchanged.
+
+### C3.1 beginner guide
+- Added preview/base72-c31.html: optional six-step contextual guide, manual navigation, auto advance on selection/placement/claim. Does not start or overwrite a game. Combined syntax passed; core scripts unchanged. Not a scripted practice scenario; browser validation pending. Official unchanged.
