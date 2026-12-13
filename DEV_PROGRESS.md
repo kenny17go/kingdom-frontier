@@ -206,3 +206,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C5.1 junction art correction
 - Added central terminator building to L/W/X embedded tile art; road geometry and engine unchanged. Direct occupied road extension blocked; independent road group counts 3/3/4 verified. New preview base72-c51.html with separate PWA resources. Visual Safari and offline retest pending; official unchanged.
+
+### C5.2 completed city flags and score split
+- Added one neutral gold flag per closed city region, independent of ownership; split city score into completed/incomplete, legacy saves show unclassified residual. Four-player full AI game passed city split reconciliation. Syntax and readback passed; Safari visual/offline retest pending. Official unchanged.
