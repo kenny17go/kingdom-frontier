@@ -1,0 +1,37 @@
+{
+  "version": "v09-alpha2",
+  "games": 40,
+  "strategies": [
+    "farm",
+    "city",
+    "road",
+    "balanced"
+  ],
+  "results": [
+    {
+      "win": 0.3,
+      "score": 36.375,
+      "farm": 20.85,
+      "claims": 4.725
+    },
+    {
+      "win": 0.2625,
+      "score": 36.725,
+      "farm": 0,
+      "claims": 0
+    },
+    {
+      "win": 0.1875,
+      "score": 34.35,
+      "farm": 0,
+      "claims": 0
+    },
+    {
+      "win": 0.25,
+      "score": 35.175,
+      "farm": 5.55,
+      "claims": 0
+    }
+  ],
+  "limitations": "shared placement heuristic; different claim policies; existing topology; fractional ties"
+}
