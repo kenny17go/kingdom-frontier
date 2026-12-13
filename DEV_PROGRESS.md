@@ -134,3 +134,11 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 - Executed 293 independent inventory/rotation assertions; failures: 0.
 - Added tests/base72-regression.js for Node runtime checks (not executed yet).
 - Preview source inspected, browser execution and semantic topology review still pending. Official unchanged.
+
+### Base72-B3b independent traversal checks
+- road separation: PASS
+- cross tile port: PASS
+- opposite field excluded: PASS
+- city adjacency: PASS
+- unfinished city excluded: PASS
+- Executed independent JS traversal against stored geometry, not the production module. Node/browser regression remains pending. No official changes.
