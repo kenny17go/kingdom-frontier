@@ -197,3 +197,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C4.1 icon verification
 - User uploaded all three approved PNG icons; GitHub base64 readback verified PNG signature and exact 180, 192, 512 square dimensions. Device installation and airplane-mode tests remain pending.
+
+### C4.1 acceptance — 2026-12-13
+- User confirmed all seven iPhone PWA checks passed: page, cache, home-screen install, icon, launch, airplane-mode play, save/restore. C4.1 iPhone acceptance complete. iPad/desktop not independently verified. Next C5: visual city/farm topology and scoring regression before release approval.
