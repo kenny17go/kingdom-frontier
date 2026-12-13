@@ -215,3 +215,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C6.3 art direction decision
 - User approved using classic Carcassonne tile terrain silhouettes and wall/field boundaries as geometric references, redrawing original Japanese storybook artwork rather than copying original illustrations. Preserve A–X topology, corner coverage, shields and junction terminators. Validate against the illustrated inventory before accepting rendered assets. No new assets or release changes in this step.
+
+### C6.3 reference silhouette draft
+- Reopened 2012 official Big Box PDF page 17 and visually inspected A–X inventory. Added assets/c63-city-silhouette-draft.svg with 18 city-type draft vector silhouettes, including distinct H/I groups and filled C. City-only draft, not production art; road overlays, exact corner seam, pixel topology and farm adjacency validation pending. Official and preview game unchanged.
