@@ -182,3 +182,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C2.5 tile texture refinement
 - Added preview/base72-c25.html: all 24 embedded SVG textures refined with grass variation, masonry highlights and warmer roofs. Existing terrain paths unchanged; core scripts identical, combined syntax passed. Browser and topology validation pending; official unchanged.
+
+### C2.6 interface polish
+- Added preview/base72-c26.html: unified header, settings, draw panel, controls and compact landscape CSS; all JS byte-identical to C2.5 and combined syntax passed. Browser layout and terrain topology pending. Official unchanged.
