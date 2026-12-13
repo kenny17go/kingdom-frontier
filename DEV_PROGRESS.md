@@ -164,3 +164,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C2b illustrated vector preview
 - Added assets/base72-art-preview-v2.svg with warm red-roof city buildings and shrine/torii details, using existing candidate geometry. 24 tiles processed; readback verified. Decorations not yet clipped to masks, topology and runtime not fully validated, not integrated. Official unchanged.
+
+### C2c gameplay art integration candidate
+- Corrected SVG extraction using nested group depth and A–X label assertions; exactly 24 assets embedded in preview/base72-c2.html. Canvas rotation and fallback painter; warm UI styling. Readback verified. Browser/runtime not executed; inherited geometry and engine issues remain. Official unchanged.
