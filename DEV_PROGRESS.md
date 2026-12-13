@@ -142,3 +142,8 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 - city adjacency: PASS
 - unfinished city excluded: PASS
 - Executed independent JS traversal against stored geometry, not the production module. Node/browser regression remains pending. No official changes.
+
+### Phase C1a — topology-first art contract
+- User confirmed Japanese storybook art and required castle shapes to match farm scoring topology. Retain Canvas/JS, no Phaser.
+- Added data/base72-art-contract.json for all 24 tiles; full city edges, distinct city groups, fixed road width (32/256 provisional), farm flood-fill acceptance and rotation checks.
+- Contract only: actual masks, L/O/P semantic review, production regression and art integration remain pending. Official unchanged.
