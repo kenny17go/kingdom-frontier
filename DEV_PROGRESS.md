@@ -254,3 +254,8 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 - User uploaded watercolor assets; A/M/X sampled as WebP RIFF files. Full 24-file verification pending (connector call limit).
 - Created preview/base72-c68.html, removed extra Canvas tile outline, retained C5.2 engine and SVG fallback. Commit c66cabbfee9562800f8801e21be25d6a1ab1f33c, readback verified.
 - Pending browser/iPhone visual and full asset validation, PWA caching and release approval. Official index unchanged.
+
+
+### C6.9 — 2026-12-13
+- preview/base72-c69.html: persist completed city scoring owners before claims are returned; shared winners get their colors, neutral/legacy unknown white. Flags 75% size, distributed by city size, capped at five unless needed for winners; throttled 180ms redraw, reduced motion respected. No scoring formula changes.
+- Script syntax checks and GitHub readback passed; commit c238d12c464f96f09de1f4e2448968c3469b0c19. Runtime/device tests, flag raising effect, full asset checks, UI and PWA pending. Old saves cannot recover past city ownership. Official index untouched.
