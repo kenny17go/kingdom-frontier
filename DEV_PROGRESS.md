@@ -176,3 +176,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C2.3 endgame polish
 - Added preview/base72-c23.html with ranked score cards, shared ranks for ties, winner heading and category score bars. Combined syntax passed; four-player engine smoke test score totals matched category sums: [{"score":55,"sum":55},{"score":57,"sum":57},{"score":32,"sum":32},{"score":55,"sum":55}]. Browser UI not executed; official unchanged.
+
+### C2.4 role marker polish
+- Added preview/base72-c24.html with distinct Canvas markers for placed city knights, road travelers, farmers and temple clergy. Combined syntax passed; core scripts byte-identical to C2.3. Browser visual test pending; official unchanged.
