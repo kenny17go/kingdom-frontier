@@ -296,3 +296,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.1 native tutorial correction
 - User rejected separate tutorial UI. Rebased preview/tutorial-v11-native.html on official V1.0 index, retaining Canvas, placement popups, same-cell legal rotation, claim layer, scoring and flags. Fixed fixtures, target restrictions and task validation added; no game save writes, no service worker registration. Syntax/readback passed; browser interaction and mobile layout unverified. Rotation lesson demonstrates native auto-legal orientation rather than manual rotation. Official unchanged.
+
+### V1.1 tutorial scoring explanations
+- Added preview/tutorial-v11-score.html from accepted native UI. Capture actual region cells, shields, temple occupancy and farm adjacent completed cities before settlement; display actual score delta and formula, role return timing. Executed all six fixed scenarios: road 3, city 8 (3 tiles + 1 shield), temple 9, farm 3; no score explanations on placement-only lessons. Syntax and readback passed. Device layout and PWA pending; production unchanged.
