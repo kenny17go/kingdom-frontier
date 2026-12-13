@@ -305,3 +305,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.1 AI speed maintenance
 - Added five AI turn delays (450/1000/2000/3000/5000 ms), default 2000 ms, persisted separately in localStorage; changing speed reschedules pending AI turn without restarting. No AI strategy or game save changes. Release cache v4, 30 resources unchanged. Syntax and readback passed; device timing and deployment pending.
+
+### V1.1 AI camera follow
+- Default-on persistent AI camera follow, actual newly placed tile detected by board key difference, eased pan at unchanged zoom, player-color outline until next placement, manual pan/zoom/center cancels animation, reduced-motion respected. Last AI pan may finish at human turn unless interrupted. Cache v5, 30 resources. Syntax/readback passed; browser animation and deployment pending. No rules changes.
