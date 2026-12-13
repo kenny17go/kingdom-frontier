@@ -286,3 +286,7 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.0 compact tutorial layout
 - User screenshot confirmed production V1.0 and 29/29 cached. Moved tutorial toggle beside offline/save status, saving a row; no gameplay changes. Root HTML commit ef137ec2d089f5e612f19324d868e2fc54654707, SW cache v2 commit e82c1fa081e0205653eccc3674ee160626b4b0a3. Syntax/readback passed; revised layout device check pending.
+
+
+### V1.1 tutorial alpha
+- Created preview/tutorial-v11-alpha.html, isolated six fixed lessons using unchanged V1.0 engine and existing WebP art. No localStorage writes or production changes. Engine fixture tests passed: road 3, shield city 8, temple 9, farm 3; placement and rotation legal. Preview JS syntax checked. Device interaction, on-tile claim markers, guidance animation and offline integration pending. Not released.
