@@ -185,3 +185,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C2.6 interface polish
 - Added preview/base72-c26.html: unified header, settings, draw panel, controls and compact landscape CSS; all JS byte-identical to C2.5 and combined syntax passed. Browser layout and terrain topology pending. Official unchanged.
+
+### C2.7 sound and feedback
+- Added preview/base72-c27.html: optional Web Audio tones for placement, claim, next draw, scoring and victory; default off, preference saved, user gesture unlock, reduced-motion placement flash. Combined syntax passed; core scripts unchanged. Safari audio and UI not tested; terrain topology pending. Official unchanged.
