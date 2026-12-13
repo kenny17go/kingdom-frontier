@@ -1,0 +1,8 @@
+(function(root){
+const groups={straight:[[0,1],[2,3]],bend:[[1],[0,2,3]],roadend:[[0,1,2,3]],castle:[[0,1,2,3]],castlewide:[[0,2,3],[1]],split:[[0,1,2,3]],meadow:[[0,1,2,3]],cross:[[0],[1],[2],[3]],cityroad:[[0,1,2,3]],citycap:[[0,3],[1],[2]],cityfull:[[0],[1],[2],[3]],junction:[[1],[2],[0,3]]};
+const sides=[[0,1],[1,2],[2,3],[3,0]],dirs=[[0,-1],[1,0],[0,1],[-1,0]];
+function topology(t){return groups[t.id].map(g=>g.map(c=>(c+t.r)%4));}
+function region(board,x,y,c){let seen=new Set(),cities=new Set(),queue=[[x,y,c]];while(queue.length){let [a,b,k]=queue.pop(),t=board.m.get(a+','+b);if(!t)continue;let g=topology(t).find(g=>g.includes(k));for(let j of g){let id=a+','+b+':'+j;if(seen.has(id))continue;seen.add(id);for(let i=0;i<4;i++){let p=sides[i].indexOf(j);if(p<0)continue;if(t.e[i]==='C'){let z=board.region(a,b,t.g.findIndex(g=>g.includes(i)));if(!z.open)cities.add(z.nodes.slice().sort()[0]);continue;}let [dx,dy]=dirs[i];if(board.m.has((a+dx)+','+(b+dy)))queue.push([a+dx,b+dy,sides[(i+2)%4][1-p]]);}}}return {nodes:[...seen],cities:[...cities]};}
+function score(board,claims,n){let points=Array(n).fill(0),seen=new Set();for(let [id] of claims){if(seen.has(id))continue;let [xy,c]=id.split(':'),[x,y]=xy.split(',').map(Number),z=region(board,x,y,+c),counts=Array(n).fill(0);for(let k of z.nodes){seen.add(k);if(claims.has(k))counts[claims.get(k)]++;}let max=Math.max(...counts);counts.forEach((v,i)=>{if(max&&v===max)points[i]+=3*z.cities.length});}return points;}
+root.Farm={topology,region,score};if(typeof module!=='undefined')module.exports=root.Farm;
+})(globalThis);
