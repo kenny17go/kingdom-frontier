@@ -224,3 +224,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C6.5 raster audit
 - Ran 128x128 approximate SVG raster flood-fill against all 24 reference farm port partitions. 24/24 pass; failures: . Report data/c65-farm-raster-audit.json. Exact SVG stroke rendering, city adjacency and seam validation remain pending. No game changes.
+
+### C6.5b I seam correction
+- Revised I city paths in assets/c65-terrain-overlay-revised.svg. Approximate 128px fill raster: one grass region, zero overlapping city interior pixels, expected eight port labels. Exact stroke raster and all-tile farm-city adjacency still pending. Game unchanged.
