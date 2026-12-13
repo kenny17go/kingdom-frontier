@@ -209,3 +209,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C5.2 completed city flags and score split
 - Added one neutral gold flag per closed city region, independent of ownership; split city score into completed/incomplete, legacy saves show unclassified residual. Four-player full AI game passed city split reconciliation. Syntax and readback passed; Safari visual/offline retest pending. Official unchanged.
+
+### C6.2 mandatory art geometry
+- Added data/base72-art-constraints-c62.json derived from reference: 24 types/72 copies, per-city full edges and corners, separate group seams, road groups, farm ports/adjacency, shields and junction buildings. Structural validation and readback passed. Actual rendered art topology remains unverified; no game or official release changes.
