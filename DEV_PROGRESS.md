@@ -179,3 +179,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C2.4 role marker polish
 - Added preview/base72-c24.html with distinct Canvas markers for placed city knights, road travelers, farmers and temple clergy. Combined syntax passed; core scripts byte-identical to C2.3. Browser visual test pending; official unchanged.
+
+### C2.5 tile texture refinement
+- Added preview/base72-c25.html: all 24 embedded SVG textures refined with grass variation, masonry highlights and warmer roofs. Existing terrain paths unchanged; core scripts identical, combined syntax passed. Browser and topology validation pending; official unchanged.
