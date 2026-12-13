@@ -158,3 +158,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 ### C1d independent mask symbols
 - Extracted all 24 candidate masks into assets/base72-mask-symbols.svg, independent 128x128 viewBoxes, no labels, suitable for renderer prototyping.
 - Candidate only: H/I city separation, exact SVG flood fill, adjacency and production regression remain unverified. Official unchanged.
+
+### C2a storybook texture preview
+- Added assets/base72-art-preview.svg: grass sprigs, warm masonry and sandy road patterns applied to existing candidate geometry, no geometry changes. Not final illustration or integrated gameplay. H/I separation and production regression still pending. Official unchanged.
