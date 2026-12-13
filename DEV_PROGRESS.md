@@ -167,3 +167,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C2c gameplay art integration candidate
 - Corrected SVG extraction using nested group depth and A–X label assertions; exactly 24 assets embedded in preview/base72-c2.html. Canvas rotation and fallback painter; warm UI styling. Readback verified. Browser/runtime not executed; inherited geometry and engine issues remain. Official unchanged.
+
+### C2.1 blank board repair
+- Isolated Base72 module lexical declarations to prevent global types/tile redeclaration. Combined script syntax and full AI game executed successfully: {"done":true,"turns":71,"tiles":72,"points":[39,58,38,51]}. New preview/base72-c21.html; browser DOM and deployment still unverified. Official unchanged.
