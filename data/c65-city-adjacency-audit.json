@@ -1,0 +1,648 @@
+{
+  "method": "128px approximate fill raster, four-neighbor city contact; not exact SVG renderer",
+  "results": [
+    {
+      "id": "A",
+      "regions": 1,
+      "expectedRegions": 1,
+      "checks": [
+        {
+          "ports": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "expected": [],
+          "actual": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "B",
+      "regions": 1,
+      "expectedRegions": 1,
+      "checks": [
+        {
+          "ports": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "expected": [],
+          "actual": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "C",
+      "regions": 0,
+      "expectedRegions": 0,
+      "checks": [],
+      "pass": true
+    },
+    {
+      "id": "D",
+      "regions": 2,
+      "expectedRegions": 2,
+      "checks": [
+        {
+          "ports": [
+            0,
+            5,
+            6,
+            7
+          ],
+          "expected": [],
+          "actual": []
+        },
+        {
+          "ports": [
+            1,
+            4
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "E",
+      "regions": 1,
+      "expectedRegions": 1,
+      "checks": [
+        {
+          "ports": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "F",
+      "regions": 2,
+      "expectedRegions": 2,
+      "checks": [
+        {
+          "ports": [
+            0,
+            1
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            4,
+            5
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "G",
+      "regions": 2,
+      "expectedRegions": 2,
+      "checks": [
+        {
+          "ports": [
+            2,
+            3
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            6,
+            7
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "H",
+      "regions": 1,
+      "expectedRegions": 1,
+      "checks": [
+        {
+          "ports": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "I",
+      "regions": 1,
+      "expectedRegions": 1,
+      "checks": [
+        {
+          "ports": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "J",
+      "regions": 2,
+      "expectedRegions": 2,
+      "checks": [
+        {
+          "ports": [
+            3,
+            4
+          ],
+          "expected": [],
+          "actual": []
+        },
+        {
+          "ports": [
+            2,
+            5,
+            6,
+            7
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "K",
+      "regions": 2,
+      "expectedRegions": 2,
+      "checks": [
+        {
+          "ports": [
+            7,
+            0
+          ],
+          "expected": [],
+          "actual": []
+        },
+        {
+          "ports": [
+            1,
+            4,
+            5,
+            6
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "L",
+      "regions": 3,
+      "expectedRegions": 3,
+      "checks": [
+        {
+          "ports": [
+            1,
+            4
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            5,
+            6
+          ],
+          "expected": [],
+          "actual": []
+        },
+        {
+          "ports": [
+            7,
+            0
+          ],
+          "expected": [],
+          "actual": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "M",
+      "regions": 1,
+      "expectedRegions": 1,
+      "checks": [
+        {
+          "ports": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "N",
+      "regions": 1,
+      "expectedRegions": 1,
+      "checks": [
+        {
+          "ports": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "O",
+      "regions": 2,
+      "expectedRegions": 2,
+      "checks": [
+        {
+          "ports": [
+            2,
+            5
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            3,
+            4
+          ],
+          "expected": [],
+          "actual": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "P",
+      "regions": 2,
+      "expectedRegions": 2,
+      "checks": [
+        {
+          "ports": [
+            2,
+            5
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            3,
+            4
+          ],
+          "expected": [],
+          "actual": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "Q",
+      "regions": 1,
+      "expectedRegions": 1,
+      "checks": [
+        {
+          "ports": [
+            4,
+            5
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "R",
+      "regions": 1,
+      "expectedRegions": 1,
+      "checks": [
+        {
+          "ports": [
+            4,
+            5
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "S",
+      "regions": 2,
+      "expectedRegions": 2,
+      "checks": [
+        {
+          "ports": [
+            4
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            5
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "T",
+      "regions": 2,
+      "expectedRegions": 2,
+      "checks": [
+        {
+          "ports": [
+            4
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        },
+        {
+          "ports": [
+            5
+          ],
+          "expected": [
+            0
+          ],
+          "actual": [
+            0
+          ]
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "U",
+      "regions": 2,
+      "expectedRegions": 2,
+      "checks": [
+        {
+          "ports": [
+            0,
+            5,
+            6,
+            7
+          ],
+          "expected": [],
+          "actual": []
+        },
+        {
+          "ports": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "expected": [],
+          "actual": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "V",
+      "regions": 2,
+      "expectedRegions": 2,
+      "checks": [
+        {
+          "ports": [
+            5,
+            6
+          ],
+          "expected": [],
+          "actual": []
+        },
+        {
+          "ports": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7
+          ],
+          "expected": [],
+          "actual": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "W",
+      "regions": 3,
+      "expectedRegions": 3,
+      "checks": [
+        {
+          "ports": [
+            3,
+            4
+          ],
+          "expected": [],
+          "actual": []
+        },
+        {
+          "ports": [
+            5,
+            6
+          ],
+          "expected": [],
+          "actual": []
+        },
+        {
+          "ports": [
+            7,
+            0,
+            1,
+            2
+          ],
+          "expected": [],
+          "actual": []
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "X",
+      "regions": 4,
+      "expectedRegions": 4,
+      "checks": [
+        {
+          "ports": [
+            7,
+            0
+          ],
+          "expected": [],
+          "actual": []
+        },
+        {
+          "ports": [
+            1,
+            2
+          ],
+          "expected": [],
+          "actual": []
+        },
+        {
+          "ports": [
+            3,
+            4
+          ],
+          "expected": [],
+          "actual": []
+        },
+        {
+          "ports": [
+            5,
+            6
+          ],
+          "expected": [],
+          "actual": []
+        }
+      ],
+      "pass": true
+    }
+  ]
+}
