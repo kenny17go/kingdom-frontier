@@ -203,3 +203,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C5 road claim report
 - User screenshot shows apparent shared road at city-side T junction. L/W/X art lacks junction terminator despite independent road groups. Direct occupied straight-road extension regression passed (U+U, second claim blocked). Screenshot history not available, so exact move sequence unverified. Prioritize junction art and full topology audit before release.
+
+### C5.1 junction art correction
+- Added central terminator building to L/W/X embedded tile art; road geometry and engine unchanged. Direct occupied road extension blocked; independent road group counts 3/3/4 verified. New preview base72-c51.html with separate PWA resources. Visual Safari and offline retest pending; official unchanged.
