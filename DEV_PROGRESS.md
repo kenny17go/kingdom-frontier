@@ -173,3 +173,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C2.2 UI polish and diagnostics
 - Added preview/base72-c22.html: board texture, tile outlines, active player styling, mobile score compactness, visible runtime error reporting. Combined syntax passed; 2–5 player AI smoke tests: [{"n":2,"done":true,"tiles":72,"turns":71,"discard":0},{"n":3,"done":true,"tiles":72,"turns":71,"discard":0},{"n":4,"done":true,"tiles":72,"turns":71,"discard":0},{"n":5,"done":true,"tiles":72,"turns":71,"discard":0}]. Browser not tested; art topology pending; official unchanged.
+
+### C2.3 endgame polish
+- Added preview/base72-c23.html with ranked score cards, shared ranks for ties, winner heading and category score bars. Combined syntax passed; four-player engine smoke test score totals matched category sums: [{"score":55,"sum":55},{"score":57,"sum":57},{"score":32,"sum":32},{"score":55,"sum":55}]. Browser UI not executed; official unchanged.
