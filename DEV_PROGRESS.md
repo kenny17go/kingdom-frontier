@@ -233,3 +233,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C6 direction correction — user confirmed
 - Stop redesigning terrain and repeating deck research. Use existing C5.2 embedded tile art and engine as the baseline; preserve original geometry, city corners, road paths, farm topology and game behavior. Improve only textures, buildings and visual detail within existing shapes. Reject generated atlas and suspend C6.3–C6.5 replacement silhouettes. Verify visual changes against baseline, not a new rule model. No game changes in this step.
+
+### C6.6a baseline-only texture refresh
+- Created preview/base72-c66.html from C5.2, replacing only grass/stone/road SVG pattern definitions in 24 embedded tiles. All non-defs SVG content and all HTML/JS outside artSources byte-identical. Readback passed. Visual Safari test pending; preview inherits C5.2 PWA registration, so use online browser preview only, not install. Official unchanged. Texture refresh is procedural, not final hand-painted artwork.
