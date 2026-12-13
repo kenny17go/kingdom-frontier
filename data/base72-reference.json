@@ -1,151 +1,855 @@
 {
   "source": "https://cdn.svc.asmodee.net/production-zman/uploads/2024/10/Carcassonne-Big-Box-Rulebook.pdf#page=22",
-  "status": "counts verified; geometry pending visual verification",
+  "status": "classic 2012 illustrated inventory transcribed; structural checks passed; engine integration pending",
   "tiles": [
     {
       "id": "A",
       "count": 2,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "GGRG",
+        "groups": [
+          [
+            2
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "cities": []
+          }
+        ],
+        "temple": true,
+        "shieldGroup": null
+      }
     },
     {
       "id": "B",
       "count": 4,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "GGGG",
+        "groups": [],
+        "farms": [
+          {
+            "ports": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "cities": []
+          }
+        ],
+        "temple": true,
+        "shieldGroup": null
+      }
     },
     {
       "id": "C",
       "count": 1,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "CCCC",
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "farms": [],
+        "temple": false,
+        "shieldGroup": 0
+      }
     },
     {
       "id": "D",
       "count": 4,
       "start": 1,
-      "geometry": null
+      "geometry": {
+        "edges": "RCRG",
+        "groups": [
+          [
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              0,
+              5,
+              6,
+              7
+            ],
+            "cities": []
+          },
+          {
+            "ports": [
+              1,
+              4
+            ],
+            "cities": [
+              0
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "E",
       "count": 5,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "CGGG",
+        "groups": [
+          [
+            0
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "cities": [
+              0
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "F",
       "count": 2,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "GCGC",
+        "groups": [
+          [
+            1,
+            3
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              0,
+              1
+            ],
+            "cities": [
+              0
+            ]
+          },
+          {
+            "ports": [
+              4,
+              5
+            ],
+            "cities": [
+              0
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": 0
+      }
     },
     {
       "id": "G",
       "count": 1,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "CGCG",
+        "groups": [
+          [
+            0,
+            2
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              2,
+              3
+            ],
+            "cities": [
+              0
+            ]
+          },
+          {
+            "ports": [
+              6,
+              7
+            ],
+            "cities": [
+              0
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "H",
       "count": 3,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "GCGC",
+        "groups": [
+          [
+            1
+          ],
+          [
+            3
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "cities": [
+              0,
+              1
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "I",
       "count": 2,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "GCCG",
+        "groups": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              0,
+              1,
+              6,
+              7
+            ],
+            "cities": [
+              0,
+              1
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "J",
       "count": 3,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "CRRG",
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              3,
+              4
+            ],
+            "cities": []
+          },
+          {
+            "ports": [
+              2,
+              5,
+              6,
+              7
+            ],
+            "cities": [
+              0
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "K",
       "count": 3,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "RCGR",
+        "groups": [
+          [
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              7,
+              0
+            ],
+            "cities": []
+          },
+          {
+            "ports": [
+              1,
+              4,
+              5,
+              6
+            ],
+            "cities": [
+              0
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "L",
       "count": 3,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "RCRR",
+        "groups": [
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              1,
+              4
+            ],
+            "cities": [
+              0
+            ]
+          },
+          {
+            "ports": [
+              5,
+              6
+            ],
+            "cities": []
+          },
+          {
+            "ports": [
+              7,
+              0
+            ],
+            "cities": []
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "M",
       "count": 2,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "CGGC",
+        "groups": [
+          [
+            0,
+            3
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "cities": [
+              0
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": 0
+      }
     },
     {
       "id": "N",
       "count": 3,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "CGGC",
+        "groups": [
+          [
+            0,
+            3
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "cities": [
+              0
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "O",
       "count": 2,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "CRRC",
+        "groups": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              2,
+              5
+            ],
+            "cities": [
+              0
+            ]
+          },
+          {
+            "ports": [
+              3,
+              4
+            ],
+            "cities": []
+          }
+        ],
+        "temple": false,
+        "shieldGroup": 0
+      }
     },
     {
       "id": "P",
       "count": 3,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "CRRC",
+        "groups": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              2,
+              5
+            ],
+            "cities": [
+              0
+            ]
+          },
+          {
+            "ports": [
+              3,
+              4
+            ],
+            "cities": []
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "Q",
       "count": 1,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "CCGC",
+        "groups": [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              4,
+              5
+            ],
+            "cities": [
+              0
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": 0
+      }
     },
     {
       "id": "R",
       "count": 3,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "CCGC",
+        "groups": [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              4,
+              5
+            ],
+            "cities": [
+              0
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "S",
       "count": 2,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "CCRC",
+        "groups": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              4
+            ],
+            "cities": [
+              0
+            ]
+          },
+          {
+            "ports": [
+              5
+            ],
+            "cities": [
+              0
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": 0
+      }
     },
     {
       "id": "T",
       "count": 1,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "CCRC",
+        "groups": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              4
+            ],
+            "cities": [
+              0
+            ]
+          },
+          {
+            "ports": [
+              5
+            ],
+            "cities": [
+              0
+            ]
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "U",
       "count": 8,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "RGRG",
+        "groups": [
+          [
+            0,
+            2
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              0,
+              5,
+              6,
+              7
+            ],
+            "cities": []
+          },
+          {
+            "ports": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "cities": []
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "V",
       "count": 9,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "GGRR",
+        "groups": [
+          [
+            2,
+            3
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              5,
+              6
+            ],
+            "cities": []
+          },
+          {
+            "ports": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              7
+            ],
+            "cities": []
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "W",
       "count": 4,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "GRRR",
+        "groups": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              3,
+              4
+            ],
+            "cities": []
+          },
+          {
+            "ports": [
+              5,
+              6
+            ],
+            "cities": []
+          },
+          {
+            "ports": [
+              7,
+              0,
+              1,
+              2
+            ],
+            "cities": []
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     },
     {
       "id": "X",
       "count": 1,
       "start": 0,
-      "geometry": null
+      "geometry": {
+        "edges": "RRRR",
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "farms": [
+          {
+            "ports": [
+              7,
+              0
+            ],
+            "cities": []
+          },
+          {
+            "ports": [
+              1,
+              2
+            ],
+            "cities": []
+          },
+          {
+            "ports": [
+              3,
+              4
+            ],
+            "cities": []
+          },
+          {
+            "ports": [
+              5,
+              6
+            ],
+            "cities": []
+          }
+        ],
+        "temple": false,
+        "shieldGroup": null
+      }
     }
   ],
-  "total": 72
+  "total": 72,
+  "geometrySource": "https://cundco.de/media/a9/61/8d/1715104335/cc-1-0-bigbox-2012-rules.pdf#page=17",
+  "convention": "N,E,S,W clockwise; ports 0,1=N; 2,3=E; 4,5=S; 6,7=W clockwise; farm cities reference group indices; G=grass R=road C=city",
+  "structuralChecks": 96
 }
