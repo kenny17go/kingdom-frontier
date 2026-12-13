@@ -239,3 +239,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C6.6b real watercolor preview
 - Added preview/base72-c66b.html from C5.2, loads assets/tile-U.webp and assets/tile-V-candidate.webp with original SVG fallback. Preview service worker registration disabled. Binary upload requires user action (connector text-only); assets not yet present or browser-tested. V candidate outlet calibration pending. Engine unchanged.
+
+### C6.6b iPhone visual acceptance
+- User screenshot confirms U/V watercolor WebP assets render on the board in multiple orientations alongside original tiles; restored game and visible markers retained. Visual quality target established. Road seam width/position still needs calibration; remaining 22 tile types pending. Screenshot is not a full gameplay regression. Official unchanged.
