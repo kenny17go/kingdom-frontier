@@ -293,3 +293,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.1 tutorial beta
 - Added preview/tutorial-v11-beta.html with on-tile role selection and confirmation, dynamic hints, animated target and flags, score/return feedback, completed-level tracking. Engine unchanged. JS syntax and readback passed; actual browser interaction and offline integration pending. Official unchanged. Tutorial flags are illustrative, not ownership-aware.
+
+### V1.1 native tutorial correction
+- User rejected separate tutorial UI. Rebased preview/tutorial-v11-native.html on official V1.0 index, retaining Canvas, placement popups, same-cell legal rotation, claim layer, scoring and flags. Fixed fixtures, target restrictions and task validation added; no game save writes, no service worker registration. Syntax/readback passed; browser interaction and mobile layout unverified. Rotation lesson demonstrates native auto-legal orientation rather than manual rotation. Official unchanged.
