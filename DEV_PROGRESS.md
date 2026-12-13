@@ -129,3 +129,8 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 ### Base72-B2 integration candidate
 - Created `preview/base72-b2.html` from alpha21, embedded Base72 engine, D start, shield scoring, eight-port farm claims, temple flags and isolated save key.
 - Readback verified; runtime/browser tests not yet run. Renderer provisional (road junctions and city boundaries require visual review); L/O/P topology review pending. Do not promote to official.
+
+### Base72-B3a structural regression
+- Executed 293 independent inventory/rotation assertions; failures: 0.
+- Added tests/base72-regression.js for Node runtime checks (not executed yet).
+- Preview source inspected, browser execution and semantic topology review still pending. Official unchanged.
