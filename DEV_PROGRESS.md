@@ -230,3 +230,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C6.5c farm-city adjacency audit
 - Approximate raster contact audit: 24/24 pass; failures none. Report data/c65-city-adjacency-audit.json. Exact SVG renderer validation remains pending; game unchanged.
+
+### C6 direction correction — user confirmed
+- Stop redesigning terrain and repeating deck research. Use existing C5.2 embedded tile art and engine as the baseline; preserve original geometry, city corners, road paths, farm topology and game behavior. Improve only textures, buildings and visual detail within existing shapes. Reject generated atlas and suspend C6.3–C6.5 replacement silhouettes. Verify visual changes against baseline, not a new rule model. No game changes in this step.
