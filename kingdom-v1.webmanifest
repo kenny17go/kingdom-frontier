@@ -1,0 +1,25 @@
+{
+  "id": "./index.html",
+  "name": "王國拓荒物語 Kingdom Frontier",
+  "short_name": "王國拓荒物語",
+  "lang": "zh-Hant",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4e8ce",
+  "theme_color": "#294a38",
+  "icons": [
+    {
+      "src": "assets/kingdom-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/kingdom-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
