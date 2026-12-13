@@ -259,3 +259,8 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 ### C6.9 — 2026-12-13
 - preview/base72-c69.html: persist completed city scoring owners before claims are returned; shared winners get their colors, neutral/legacy unknown white. Flags 75% size, distributed by city size, capped at five unless needed for winners; throttled 180ms redraw, reduced motion respected. No scoring formula changes.
 - Script syntax checks and GitHub readback passed; commit c238d12c464f96f09de1f4e2448968c3469b0c19. Runtime/device tests, flag raising effect, full asset checks, UI and PWA pending. Old saves cannot recover past city ownership. Official index untouched.
+
+
+### V1.0 RC1
+- Added preview/base72-rc1.html, storybook branding, compact header and collapsible help. Engine unchanged from C6.9.
+- Added RC1 manifest and SW with required 29 resources (HTML, manifest, 24 WebP, 3 icons). Cache status checks all 29. Syntax and GitHub readback passed; actual deployment/cache and device validation pending. Preview SW scope overlaps previous previews; official root unaffected. Flag raising effect still pending. No official release.
