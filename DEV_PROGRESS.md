@@ -221,3 +221,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C6.4 terrain overlay draft
 - Added assets/c64-terrain-overlay-draft.svg with all 24 city/road overlays, junction and shrine markers. 48 city/road group count comparisons passed. Actual pixel flood-fill, edge coverage and farm adjacency not yet executed; draft not approved. Game unchanged.
+
+### C6.5 raster audit
+- Ran 128x128 approximate SVG raster flood-fill against all 24 reference farm port partitions. 24/24 pass; failures: . Report data/c65-farm-raster-audit.json. Exact SVG stroke rendering, city adjacency and seam validation remain pending. No game changes.
