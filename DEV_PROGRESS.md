@@ -264,3 +264,9 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 ### V1.0 RC1
 - Added preview/base72-rc1.html, storybook branding, compact header and collapsible help. Engine unchanged from C6.9.
 - Added RC1 manifest and SW with required 29 resources (HTML, manifest, 24 WebP, 3 icons). Cache status checks all 29. Syntax and GitHub readback passed; actual deployment/cache and device validation pending. Preview SW scope overlaps previous previews; official root unaffected. Flag raising effect still pending. No official release.
+
+
+### RC1 final animation and engine smoke tests
+- Added staggered 650ms flag raising, 100ms per flag delay, reduced-motion support. Commit 3d69eeb3d36f92bc1687251589b6815033ad7fec; syntax and readback passed.
+- Executed actual RC1 engine scripts for 2/3/4/5-player AI games, each 71 turns and 72 placed tiles, all finished; score breakdown reconciliation and serialized city owner roundtrip passed in all four. Completed city counts 11/10/10/9 respectively.
+- Browser/iPhone visual, all-resource offline cache and release approval remain pending. Official index unchanged.
