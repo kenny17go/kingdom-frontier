@@ -98,3 +98,6 @@ Alpha2 小修：真人預設名稱改為玩家1、玩家2等，自訂名稱保�
 
 ## R-FARM-03
 新增18項農田案例測試：四方向完整/未完成城堡、道路終點繞行、城堡去重、平手及多數占領。保存 tests/farm-topology-scenarios.js。尚未整合遊戲及1000局模擬；維持3分及正式版。
+
+## R-FARM-04 pilot
+20 seeds × 2 topology versions, 4 AI normal, 72 tiles, 7 pieces, unchanged 3 points. Saved tests/farm-v2-pilot.js and .json. Score conservation checked. Pilot uses existing AI, not distinct strategies; not 1000 games. Next expand strategy comparison and validate topology geometry. Official unchanged.
