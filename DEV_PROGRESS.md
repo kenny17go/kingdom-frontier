@@ -248,3 +248,9 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 - User approved 24 watercolor designs. Local calibrated WebP pack prepared under assets/base72-watercolor/; six representative city joins visually inspected, minor corner/texture seams remain. No exhaustive topology or device validation claimed.
 - Created preview/base72-c67.html (commit 7e44428844aebe5b28d846bc3649f0e7b09b4a24), verified readback. C5.2 engine retained, external WebP with SVG fallback; preview PWA registration disabled pending asset caching validation.
 - Pending user upload of 24 WebP assets, then browser and iPhone validation, PWA caching and release approval. Official index untouched.
+
+
+### C6.8 — 2026-12-13
+- User uploaded watercolor assets; A/M/X sampled as WebP RIFF files. Full 24-file verification pending (connector call limit).
+- Created preview/base72-c68.html, removed extra Canvas tile outline, retained C5.2 engine and SVG fallback. Commit c66cabbfee9562800f8801e21be25d6a1ab1f33c, readback verified.
+- Pending browser/iPhone visual and full asset validation, PWA caching and release approval. Official index unchanged.
