@@ -200,3 +200,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C4.1 acceptance — 2026-12-13
 - User confirmed all seven iPhone PWA checks passed: page, cache, home-screen install, icon, launch, airplane-mode play, save/restore. C4.1 iPhone acceptance complete. iPad/desktop not independently verified. Next C5: visual city/farm topology and scoring regression before release approval.
+
+### C5 road claim report
+- User screenshot shows apparent shared road at city-side T junction. L/W/X art lacks junction terminator despite independent road groups. Direct occupied straight-road extension regression passed (U+U, second claim blocked). Screenshot history not available, so exact move sequence unverified. Prioritize junction art and full topology audit before release.
