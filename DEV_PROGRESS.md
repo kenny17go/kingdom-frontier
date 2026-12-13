@@ -119,3 +119,9 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ## Base72 Phase A2 — 2026-12-13
 已取得2012 Big Box 官方圖鑑 B1（PDF第17頁）並逐張目視轉錄 A–X 的四邊、道路/城堡群、八接口農田群、相鄰城堡群、神社與徽章至 data/base72-reference.json。72張含D起始一張，神社6張，徽章8張。96旋轉結構檢查通過（接口覆蓋、無重複、城堡引用），遠端讀回一致，commit f24666f3595676919ab28b1fdff275eb27390b56。尚未進行跨板塊案例或引擎整合；結構檢查不能替代拓撲語義回歸。下一步沿用 v09-alpha21 的 Board/Game，接入新牌組、農田群與徽章計分，隔離存檔版本及預覽，保留原操作。正式 index.html 與既有預覽未改。
+
+
+### Base72-B1 — isolated engine
+- Added `engine/base72.js`: 24 types, 71 drawable tiles plus D start, rotated eight-port farm traversal, majority and unique completed-city scoring.
+- Source readback verified. Runtime and UI integration pending; geometry visual review pending (L/O/P). Shield count correction: 10, not 8.
+- Official and prior preview unchanged. Next: runtime regression, integrate Board/Game and renderer in independent preview.
