@@ -107,3 +107,12 @@ Alpha2 小修：真人預設名稱改為玩家1、玩家2等，自訂名稱保�
 
 ## Base72 Phase A inventory
 User approved exact classic tile distribution, cancels 1000-game balance optimization; retain correctness tests. data/base72-reference.json records A-X counts (72 incl. one D start, 71 draw). Official PDF direct access failed; indexed official inventory confirms counts but does not expose sufficient geometry, so geometry fields remain null pending visual verification. No changes to playable version.
+
+## 最新交接清單｜Base72
+- 保留既有正式版及 v09-alpha21 預覽，不重建遊戲。
+- 已完成農田八接口研究原型、72項案例檢查、40局拓撲及80局策略試驗；研究原型尚未整合。
+- data/base72-reference.json 已保存24類72張數量；地形欄位尚未核實，禁止猜測。優先取得官方板塊圖鑑並逐張核對，含D起始板塊、徽章及神社接道路。
+- 使用者取消1000局平衡最佳化；保留96方向及連通、計分、存檔、AI基本回歸測試。
+- 農田每完整城堡3分，不限制面積；地形與美術一致。
+- 下一步：24類地形資料→引擎整合與回歸→原創日系童話美術→全畫面浮動HUD→互動入門教學→PWA與實機驗收。
+- 未經確認不更新正式版；每階段保存測試及遠端讀回。一般聊天繼續。
