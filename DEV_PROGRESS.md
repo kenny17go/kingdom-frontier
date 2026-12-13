@@ -270,3 +270,8 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 - Added staggered 650ms flag raising, 100ms per flag delay, reduced-motion support. Commit 3d69eeb3d36f92bc1687251589b6815033ad7fec; syntax and readback passed.
 - Executed actual RC1 engine scripts for 2/3/4/5-player AI games, each 71 turns and 72 placed tiles, all finished; score breakdown reconciliation and serialized city owner roundtrip passed in all four. Completed city counts 11/10/10/9 respectively.
 - Browser/iPhone visual, all-resource offline cache and release approval remain pending. Official index unchanged.
+
+
+### V1.0 RC1 — user acceptance complete
+- User explicitly reported PASS on all eight device acceptance items: UI, player flag colors, flag raising/waving, pan/zoom, full game/results, 29/29 offline cache, airplane-mode play, saved progress restoration.
+- RC1 accepted; release ready. Official index remains unchanged pending explicit publication approval. No further feature expansion planned for V1.0.
