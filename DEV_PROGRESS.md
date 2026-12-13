@@ -151,3 +151,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 ### C1b mask candidate atlas
 - Generated 24 raster-derived masks (128px prototype, road width 16px), flood-filled farm regions and compared edge-port partitions.
 - 22/24 passed; failed: O, P. Candidate atlas assets/base72-mask-candidate.svg; not production art. City group separation and city adjacency not yet verified. Official unchanged.
+
+### C1c official atlas review
+- Reopened official 2012 Big Box rules page 17: https://cundco.de/media/a9/61/8d/1715104335/cc-1-0-bigbox-2012-rules.pdf#page=17 . O/P show diagonal NW city and SE curved road with continuous intervening field. Corrected candidate SVG O/P; independent raster approximation port test passed. SVG itself not rasterized/tested yet. Other 22 candidate masks unchanged; full visual equivalence, city groups, farm adjacency and production tests remain pending. Official unchanged.
