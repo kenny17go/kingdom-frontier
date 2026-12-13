@@ -161,3 +161,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C2a storybook texture preview
 - Added assets/base72-art-preview.svg: grass sprigs, warm masonry and sandy road patterns applied to existing candidate geometry, no geometry changes. Not final illustration or integrated gameplay. H/I separation and production regression still pending. Official unchanged.
+
+### C2b illustrated vector preview
+- Added assets/base72-art-preview-v2.svg with warm red-roof city buildings and shrine/torii details, using existing candidate geometry. 24 tiles processed; readback verified. Decorations not yet clipped to masks, topology and runtime not fully validated, not integrated. Official unchanged.
