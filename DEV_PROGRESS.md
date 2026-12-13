@@ -125,3 +125,7 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 - Added `engine/base72.js`: 24 types, 71 drawable tiles plus D start, rotated eight-port farm traversal, majority and unique completed-city scoring.
 - Source readback verified. Runtime and UI integration pending; geometry visual review pending (L/O/P). Shield count correction: 10, not 8.
 - Official and prior preview unchanged. Next: runtime regression, integrate Board/Game and renderer in independent preview.
+
+### Base72-B2 integration candidate
+- Created `preview/base72-b2.html` from alpha21, embedded Base72 engine, D start, shield scoring, eight-port farm claims, temple flags and isolated save key.
+- Readback verified; runtime/browser tests not yet run. Renderer provisional (road junctions and city boundaries require visual review); L/O/P topology review pending. Do not promote to official.
