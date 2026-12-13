@@ -104,3 +104,6 @@ Alpha2 小修：真人預設名稱改為玩家1、玩家2等，自訂名稱保�
 
 ## R-FARM-05
 40 seeds × old/new = 80 games, rotating four claim preferences, same placement AI, 72 tiles, 7 pieces. Results {"old farm":{"n":40,"score":1741,"farm":705,"win":15.5},"old city":{"n":40,"score":1686,"farm":381,"win":8},"old road":{"n":40,"score":1565,"farm":381,"win":8},"old balanced":{"n":40,"score":1636,"farm":294,"win":8.5},"new farm":{"n":40,"score":1785,"farm":702,"win":12},"new city":{"n":40,"score":1730,"farm":462,"win":7},"new road":{"n":40,"score":1675,"farm":483,"win":10},"new balanced":{"n":40,"score":1757,"farm":441,"win":11}}. Saved tests/farm-strategy-v2.js and farm-strategy-v2-pilot.json. Not full strategic placement or 1000 games; official unchanged.
+
+## Base72 Phase A inventory
+User approved exact classic tile distribution, cancels 1000-game balance optimization; retain correctness tests. data/base72-reference.json records A-X counts (72 incl. one D start, 71 draw). Official PDF direct access failed; indexed official inventory confirms counts but does not expose sufficient geometry, so geometry fields remain null pending visual verification. No changes to playable version.
