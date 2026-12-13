@@ -236,3 +236,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C6.6a baseline-only texture refresh
 - Created preview/base72-c66.html from C5.2, replacing only grass/stone/road SVG pattern definitions in 24 embedded tiles. All non-defs SVG content and all HTML/JS outside artSources byte-identical. Readback passed. Visual Safari test pending; preview inherits C5.2 PWA registration, so use online browser preview only, not install. Official unchanged. Texture refresh is procedural, not final hand-painted artwork.
+
+### C6.6b real watercolor preview
+- Added preview/base72-c66b.html from C5.2, loads assets/tile-U.webp and assets/tile-V-candidate.webp with original SVG fallback. Preview service worker registration disabled. Binary upload requires user action (connector text-only); assets not yet present or browser-tested. V candidate outlet calibration pending. Engine unchanged.
