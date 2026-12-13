@@ -290,3 +290,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.1 tutorial alpha
 - Created preview/tutorial-v11-alpha.html, isolated six fixed lessons using unchanged V1.0 engine and existing WebP art. No localStorage writes or production changes. Engine fixture tests passed: road 3, shield city 8, temple 9, farm 3; placement and rotation legal. Preview JS syntax checked. Device interaction, on-tile claim markers, guidance animation and offline integration pending. Not released.
+
+### V1.1 tutorial beta
+- Added preview/tutorial-v11-beta.html with on-tile role selection and confirmation, dynamic hints, animated target and flags, score/return feedback, completed-level tracking. Engine unchanged. JS syntax and readback passed; actual browser interaction and offline integration pending. Official unchanged. Tutorial flags are illustrative, not ownership-aware.
