@@ -191,3 +191,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C3.1 beginner guide
 - Added preview/base72-c31.html: optional six-step contextual guide, manual navigation, auto advance on selection/placement/claim. Does not start or overwrite a game. Combined syntax passed; core scripts unchanged. Not a scripted practice scenario; browser validation pending. Official unchanged.
+
+### C4.1 PWA preview
+- Added isolated preview HTML, manifest and service worker. Core HTML and manifest precached; optional icon PNGs pending manual upload to assets/kingdom-icon-{180,192,512}.png. Cache handles exact preview resources only. JS syntax and readback passed; real offline/install tests pending. Official unchanged.
