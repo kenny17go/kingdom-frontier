@@ -1,0 +1,151 @@
+{
+  "source": "https://cdn.svc.asmodee.net/production-zman/uploads/2024/10/Carcassonne-Big-Box-Rulebook.pdf#page=22",
+  "status": "counts verified; geometry pending visual verification",
+  "tiles": [
+    {
+      "id": "A",
+      "count": 2,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "B",
+      "count": 4,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "C",
+      "count": 1,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "D",
+      "count": 4,
+      "start": 1,
+      "geometry": null
+    },
+    {
+      "id": "E",
+      "count": 5,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "F",
+      "count": 2,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "G",
+      "count": 1,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "H",
+      "count": 3,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "I",
+      "count": 2,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "J",
+      "count": 3,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "K",
+      "count": 3,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "L",
+      "count": 3,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "M",
+      "count": 2,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "N",
+      "count": 3,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "O",
+      "count": 2,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "P",
+      "count": 3,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "Q",
+      "count": 1,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "R",
+      "count": 3,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "S",
+      "count": 2,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "T",
+      "count": 1,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "U",
+      "count": 8,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "V",
+      "count": 9,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "W",
+      "count": 4,
+      "start": 0,
+      "geometry": null
+    },
+    {
+      "id": "X",
+      "count": 1,
+      "start": 0,
+      "geometry": null
+    }
+  ],
+  "total": 72
+}
