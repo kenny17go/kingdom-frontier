@@ -299,3 +299,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.1 tutorial scoring explanations
 - Added preview/tutorial-v11-score.html from accepted native UI. Capture actual region cells, shields, temple occupancy and farm adjacent completed cities before settlement; display actual score delta and formula, role return timing. Executed all six fixed scenarios: road 3, city 8 (3 tiles + 1 shield), temple 9, farm 3; no score explanations on placement-only lessons. Syntax and readback passed. Device layout and PWA pending; production unchanged.
+
+### V1.1 official release
+- User explicitly approved native scoring tutorial release. Root index V1.1 links to tutorial.html; original game engine and save key unchanged. Tutorial has no game save writes. Existing manifest retained for installed PWA identity; release cache v3 includes 30 resources (added tutorial.html). Archived V1.0 as preview/legacy-v10.html with separate save key and disabled SW registration. Existing previews retained. Syntax and GitHub readback passed; live deployment and device offline test pending.
