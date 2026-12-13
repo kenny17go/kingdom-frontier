@@ -218,3 +218,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C6.3 reference silhouette draft
 - Reopened 2012 official Big Box PDF page 17 and visually inspected A–X inventory. Added assets/c63-city-silhouette-draft.svg with 18 city-type draft vector silhouettes, including distinct H/I groups and filled C. City-only draft, not production art; road overlays, exact corner seam, pixel topology and farm adjacency validation pending. Official and preview game unchanged.
+
+### C6.4 terrain overlay draft
+- Added assets/c64-terrain-overlay-draft.svg with all 24 city/road overlays, junction and shrine markers. 48 city/road group count comparisons passed. Actual pixel flood-fill, edge coverage and farm adjacency not yet executed; draft not approved. Game unchanged.
