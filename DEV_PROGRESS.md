@@ -242,3 +242,9 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### C6.6b iPhone visual acceptance
 - User screenshot confirms U/V watercolor WebP assets render on the board in multiple orientations alongside original tiles; restored game and visible markers retained. Visual quality target established. Road seam width/position still needs calibration; remaining 22 tile types pending. Screenshot is not a full gameplay regression. Official unchanged.
+
+
+### C6.7 — 2026-12-13
+- User approved 24 watercolor designs. Local calibrated WebP pack prepared under assets/base72-watercolor/; six representative city joins visually inspected, minor corner/texture seams remain. No exhaustive topology or device validation claimed.
+- Created preview/base72-c67.html (commit 7e44428844aebe5b28d846bc3649f0e7b09b4a24), verified readback. C5.2 engine retained, external WebP with SVG fallback; preview PWA registration disabled pending asset caching validation.
+- Pending user upload of 24 WebP assets, then browser and iPhone validation, PWA caching and release approval. Official index untouched.
