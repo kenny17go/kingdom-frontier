@@ -302,3 +302,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.1 official release
 - User explicitly approved native scoring tutorial release. Root index V1.1 links to tutorial.html; original game engine and save key unchanged. Tutorial has no game save writes. Existing manifest retained for installed PWA identity; release cache v3 includes 30 resources (added tutorial.html). Archived V1.0 as preview/legacy-v10.html with separate save key and disabled SW registration. Existing previews retained. Syntax and GitHub readback passed; live deployment and device offline test pending.
+
+### V1.1 AI speed maintenance
+- Added five AI turn delays (450/1000/2000/3000/5000 ms), default 2000 ms, persisted separately in localStorage; changing speed reschedules pending AI turn without restarting. No AI strategy or game save changes. Release cache v4, 30 resources unchanged. Syntax and readback passed; device timing and deployment pending.
