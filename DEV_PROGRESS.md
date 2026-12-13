@@ -282,3 +282,7 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 - RC1 unchanged (SHA 8e11e6c8f6e9e2b1b841b6cac571e1d2b39cbc62); old root archived as preview/legacy-v06-beta6.html. Syntax and all changed-file readbacks passed.
 - Public HTTP verification attempted but web tool could not access site/manifest; commit workflow lookup returned no runs. Deployment and production-scope offline behavior remain unverified, not a confirmed failure. User should open official URL and check V1.0 and 29/29 cache. Root SW scope includes preview paths, but fetch handler only intercepts production resources.
 - V1.0 feature development frozen; future changes require separate maintenance or expansion phase.
+
+
+### V1.0 compact tutorial layout
+- User screenshot confirmed production V1.0 and 29/29 cached. Moved tutorial toggle beside offline/save status, saving a row; no gameplay changes. Root HTML commit ef137ec2d089f5e612f19324d868e2fc54654707, SW cache v2 commit e82c1fa081e0205653eccc3674ee160626b4b0a3. Syntax/readback passed; revised layout device check pending.
