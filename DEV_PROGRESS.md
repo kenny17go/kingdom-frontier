@@ -317,3 +317,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.1.1 cache visibility fix
 - User screenshot showed previous settings despite 30/30. Repository v7 confirmed locked controls; deployment/cache cause not independently verified. Added visible V1.1.1 and r8, sync recommended supply after restore without changing active game, SW updateViaCache none and reload install/network no-store. Syntax/readback verified; live device pending.
+
+### V1.1.2 settings polish
+- User confirmed V1.1.1 screenshot r8 and 108/4 supply10. Grouped settings into match, names, preferences, two-column responsive layout; read-only supply summary, hidden original controls retain IDs and logic. Cache r9. Syntax, unique control IDs and readback passed; actual mobile layout pending. No gameplay changes.
