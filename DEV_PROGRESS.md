@@ -323,3 +323,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.1.3 claim controls obstruction
 - User screenshot showed claim popup obscuring lower role markers. Moved claim actions into controls outside canvas; removed coordinate positioning; hidden outside claim phase. Cache r10. Syntax and readback passed; mobile layout pending. Tutorial page not yet changed.
+
+### V1.1.4 floating claim controls
+- User rejected fixed controls. Restored original floating popup, positioned 8px below lowest spread role marker; above markers if bottom space insufficient, clamped if neither fits. Cache r11. Syntax/readback passed; mobile edge cases pending. Tutorial unchanged.
