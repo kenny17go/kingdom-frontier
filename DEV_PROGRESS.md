@@ -308,3 +308,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.1 AI camera follow
 - Default-on persistent AI camera follow, actual newly placed tile detected by board key difference, eased pan at unchanged zoom, player-color outline until next placement, manual pan/zoom/center cancels animation, reduced-motion respected. Last AI pan may finish at human turn unless interrupted. Cache v5, 30 resources. Syntax/readback passed; browser animation and deployment pending. No rules changes.
+
+### V1.1 endgame dialog
+- Auto-open modal once per game (also on restored completed game), tied ranks and joint winners, player colors and scores; replay same settings, open settings for new game, close to inspect board, reopen ranking. Existing scoring and save format unchanged. Cache v6, 30 resources. Syntax/readback passed; device modal and replay behavior pending.
