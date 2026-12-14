@@ -311,3 +311,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.1 endgame dialog
 - Auto-open modal once per game (also on restored completed game), tied ranks and joint winners, player colors and scores; replay same settings, open settings for new game, close to inspect board, reopen ranking. Existing scoring and save format unchanged. Cache v6, 30 resources. Syntax/readback passed; device modal and replay behavior pending.
+
+### V1.1 fixed rules and automatic supply
+- User approved matrix 36:7/5/5/3, 72:7/7/7/7, 108:10/10/10/7 for 2–5 players. New games enforce matrix and farm scoring enabled; supply and farm controls disabled. Existing saved games retain their original rules until new game. Replay uses new fixed rules. All 12 matrix outputs and syntax/readback verified; device deployment pending. Cache v7.
