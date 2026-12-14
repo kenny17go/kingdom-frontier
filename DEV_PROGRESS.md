@@ -314,3 +314,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.1 fixed rules and automatic supply
 - User approved matrix 36:7/5/5/3, 72:7/7/7/7, 108:10/10/10/7 for 2–5 players. New games enforce matrix and farm scoring enabled; supply and farm controls disabled. Existing saved games retain their original rules until new game. Replay uses new fixed rules. All 12 matrix outputs and syntax/readback verified; device deployment pending. Cache v7.
+
+### V1.1.1 cache visibility fix
+- User screenshot showed previous settings despite 30/30. Repository v7 confirmed locked controls; deployment/cache cause not independently verified. Added visible V1.1.1 and r8, sync recommended supply after restore without changing active game, SW updateViaCache none and reload install/network no-store. Syntax/readback verified; live device pending.
