@@ -320,3 +320,6 @@ User approved exact classic tile distribution, cancels 1000-game balance optimiz
 
 ### V1.1.2 settings polish
 - User confirmed V1.1.1 screenshot r8 and 108/4 supply10. Grouped settings into match, names, preferences, two-column responsive layout; read-only supply summary, hidden original controls retain IDs and logic. Cache r9. Syntax, unique control IDs and readback passed; actual mobile layout pending. No gameplay changes.
+
+### V1.1.3 claim controls obstruction
+- User screenshot showed claim popup obscuring lower role markers. Moved claim actions into controls outside canvas; removed coordinate positioning; hidden outside claim phase. Cache r10. Syntax and readback passed; mobile layout pending. Tutorial page not yet changed.
